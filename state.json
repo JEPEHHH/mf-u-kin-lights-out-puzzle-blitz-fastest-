@@ -1,0 +1,27 @@
+{
+ "slug": "u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765",
+ "state": "butuh_human",
+ "title": "Lights Out Puzzle: Fastest Exact Solver",
+ "source": "make.fun competition",
+ "deadline": "2026-12-26T23:00:00Z",
+ "prize": 7,
+ "start_time": "2026-12-26T15:00:00Z",
+ "notes": "Gaussian elimination over GF(2) with bitset representation. Tested: 1x1, 2x2, 3x3, 5x5, 40x40 - all pass.",
+ "history": [
+  {
+   "from": "dikerjakan",
+   "to": "butuh_human",
+   "at": "2026-12-26T19:43:52.596168+00:00",
+   "note": "ditolak_final: Direktori repo https://github.com/JEPEHHH/mf-${SLUG} tidak ditemukan"
+  },
+  {
+   "from": "butuh_human",
+   "to": "butuh_human",
+   "at": "2026-12-26T19:45:01.686113+00:00",
+   "note": "ditolak_final: Direktori repo https://github.com/JEPEHHH/mf-u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765 tidak ditemukan"
+  }
+ ],
+ "close_status": "ditolak_final",
+ "skip_reason": "Direktori repo https://github.com/JEPEHHH/mf-u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765 tidak ditemukan",
+ "updated_at": "2026-12-26T19:45:01.686113+00:00"
+}
